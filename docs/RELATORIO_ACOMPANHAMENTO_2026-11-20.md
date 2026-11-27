@@ -246,13 +246,13 @@ O teste utilizou a configuração já existente de Lab Quimica: segunda-feira, d
 
 O administrador temporário usado para criar as contas foi desativado. Os registros de convite de teste foram marcados para não envio e tiveram URLs e conteúdo preparado redigidos. Nenhum e-mail externo foi enviado.
 
-**Links para submissão do sistema**
+**Integrantes do grupo**
 
-O LabReserva está organizado como um monorepositório full-stack. O código de interface e o código de servidor não foram separados em dois repositórios independentes. As rotas de servidor Next.js são publicadas junto ao site na Vercel; o Supabase hospeda a API de dados e autenticação.
+**Grupo:** LabReserva
 
-| Entrega solicitada | Link | Observação |
-| --- | --- | --- |
-| Repositório Front-end | https://github.com/HenryGabriel7/labreserva | Monorepositório público; interface em src/app e src/components. |
-| Repositório Back-end | https://github.com/HenryGabriel7/labreserva | Mesmo monorepositório; handlers em src/app/api, serviços em src/lib e funções/migrações em supabase. |
-| Deploy Front-end | https://labreserva.vercel.app | Interface web publicada. |
-| Deploy Back-end | [API de usuários na Vercel](https://labreserva.vercel.app/api/usuarios) e [API REST do Supabase](https://hvcetcfairwfuyxlyynl.supabase.co/rest/v1/) | Rotas de servidor na Vercel e API/Auth do Supabase; o endpoint de usuários exige autenticação administrativa. |
+- **Henry Gabriel** — Front-end.
+- **Willian** — Back-end.
+- **Filipi Matias** — Scrum Master e responsável pela elaboração deste relatório.
+- **Cauã** — BO (Business Owner).
+
+As senhas das contas de teste não constam neste documento público. Para proteger a conta administrativa, as credenciais de demonstração devem ser enviadas diretamente ao professor por um canal privado.
