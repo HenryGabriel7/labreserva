@@ -255,4 +255,4 @@ O LabReserva está organizado como um monorepositório full-stack. O código de 
 | Repositório Front-end | https://github.com/HenryGabriel7/labreserva | Monorepositório público; interface em src/app e src/components. |
 | Repositório Back-end | https://github.com/HenryGabriel7/labreserva | Mesmo monorepositório; handlers em src/app/api, serviços em src/lib e funções/migrações em supabase. |
 | Deploy Front-end | https://labreserva.vercel.app | Interface web publicada. |
-| Deploy Back-end | https://labreserva.vercel.app/api/usuarios e https://hvcetcfairwfuyxlyynl.supabase.co | Rotas de servidor na Vercel e API/Auth do Supabase; o endpoint de usuários exige autenticação administrativa. |
+| Deploy Back-end | [API de usuários na Vercel](https://labreserva.vercel.app/api/usuarios) e [API REST do Supabase](https://hvcetcfairwfuyxlyynl.supabase.co/rest/v1/) | Rotas de servidor na Vercel e API/Auth do Supabase; o endpoint de usuários exige autenticação administrativa. |
